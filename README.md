@@ -65,9 +65,9 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://paulomarcelli.github.io/Projetos/Projetos/Portfolio/"><img src="https://raw.githubusercontent.com/paulomarcelli/Projetos/main/docs/capas/portfolio.webp" alt="Portfólio de Paulo Marcelli com computador antigo e limões sobre fundo amarelo"></a>
+      <a href="https://paulomarcelli.github.io/Projetos/Projetos/Portfolio/"><img src="https://raw.githubusercontent.com/paulomarcelli/Projetos/main/docs/capas/portfolio.webp" alt="Portfólio com piso xadrez amarelo e o nome Paulo Marcelli em neon dentro de um limão"></a>
       <h3>🍋 Portfólio</h3>
-      Uma TV de tubo para explorar meus projetos, com seis canais, textura VHS e uma versão alternativa em 3D.<br>
+      Um comercial dos anos 80 em cinco planos: piso xadrez, neon, TV de tubo com seis canais e textura VHS.<br>
       <sub>JavaScript · Vite · Three.js · GSAP</sub><br><br>
       <a href="https://paulomarcelli.github.io/Projetos/Projetos/Portfolio/"><b>Abrir o portfólio ↗</b></a> · <a href="https://github.com/paulomarcelli/Projetos/tree/main/Projetos/Portfolio">Código</a>
     </td>
