@@ -1,22 +1,22 @@
 <div align="center">
 
-<img src="./assets/caos/banner.svg" alt="Paulo Marcelli: desenvolvedor, IA, jogos e 3D" width="100%" />
+<img src="./assets/limao/banner.webp" alt="Paulo Marcelli: desenvolvedor, IA, jogos e 3D" width="100%" />
 
-<a href="https://github.com/paulomarcelli/Projetos"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=22&duration=2800&pause=900&color=FF1F3D&center=true&vCenter=true&width=640&lines=RAG+e+GraphRAG+com+fontes;Automa%C3%A7%C3%B5es+com+n8n+e+Machine+Learning;Landing+pages+animadas+em+3D;Jogos+feitos+com+IA" alt="RAG e GraphRAG com fontes · Automações com n8n e Machine Learning · Landing pages animadas em 3D · Jogos feitos com IA" /></a>
+<a href="https://github.com/paulomarcelli/Projetos"><img src="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=700&size=22&duration=2800&pause=900&color=D87826&center=true&vCenter=true&width=640&lines=RAG+e+GraphRAG+com+fontes;Automa%C3%A7%C3%B5es+com+n8n+e+Machine+Learning;Landing+pages+animadas+em+3D;Jogos+feitos+com+IA" alt="RAG e GraphRAG com fontes · Automações com n8n e Machine Learning · Landing pages animadas em 3D · Jogos feitos com IA" /></a>
 
 **Estudante de Análise e Desenvolvimento de Sistemas na FECAP. Construo com IA:**<br>
 **sistemas com RAG e agentes, automações, landing pages animadas em 3D e jogos.**
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0a0204?style=for-the-badge&logo=githubpages&logoColor=ff1f3d)](https://paulomarcelli.github.io/Projetos/Projetos/Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0204?style=for-the-badge&logo=linkedin&logoColor=ff1f3d)](https://www.linkedin.com/in/paulo-marcelli-06a7bb304/)
-[![Substack](https://img.shields.io/badge/Substack-0a0204?style=for-the-badge&logo=substack&logoColor=ff1f3d)](https://paulomarcelli.substack.com/)
-[![Todos os projetos](https://img.shields.io/badge/Todos_os_projetos-0a0204?style=for-the-badge&logo=github&logoColor=ff1f3d)](https://github.com/paulomarcelli/Projetos)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-85231e?style=for-the-badge&logo=githubpages&logoColor=ffea92)](https://paulomarcelli.github.io/Projetos/Projetos/Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-85231e?style=for-the-badge&logo=linkedin&logoColor=ffea92)](https://www.linkedin.com/in/paulo-marcelli-06a7bb304/)
+[![Substack](https://img.shields.io/badge/Substack-85231e?style=for-the-badge&logo=substack&logoColor=ffea92)](https://paulomarcelli.substack.com/)
+[![Todos os projetos](https://img.shields.io/badge/Todos_os_projetos-85231e?style=for-the-badge&logo=github&logoColor=ffea92)](https://github.com/paulomarcelli/Projetos)
 
-<img src="./assets/caos/divisor.svg" alt="" width="100%" />
+<img src="./assets/limao/divisor.svg" alt="" width="100%" />
 
 </div>
 
-<img src="./assets/caos/sobre.svg" alt="Sobre mim" height="56" />
+<img src="./assets/limao/sobre.png" alt="Sobre mim" height="44" />
 
 - 🎓 Curso **Análise e Desenvolvimento de Sistemas (ADS)** na [FECAP](https://www.fecap.br/).
 - 💬 Sou **consultor de atendimento trilíngue** (português, inglês e espanhol) na [Apex America](https://apexamerica.com.br/).
@@ -28,7 +28,7 @@
 - 🔭 desenvolvendo a [Iris](https://github.com/paulomarcelli/Projetos/tree/main/Projetos/Iris) (cenários de Relações Internacionais) e o jogo [Aurora](https://github.com/paulomarcelli/Projetos/tree/main/Projetos/Aurora-Jogo);
 - 📚 estudando banco de dados (Oracle, MySQL e PL/SQL), Programação Orientada a Objetos em C# e desenvolvimento full stack na faculdade.
 
-<img src="./assets/caos/grimorio.svg" alt="Grimório de projetos" height="56" />
+<img src="./assets/limao/grimorio.png" alt="Projetos" height="44" />
 
 <table>
   <tr>
@@ -65,10 +65,10 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://paulomarcelli.github.io/Projetos/Projetos/Portfolio/"><img src="https://raw.githubusercontent.com/paulomarcelli/Projetos/main/docs/capas/portfolio.webp" alt="Portfólio: um túnel 3D com as telas dos projetos"></a>
-      <h3>🌀 Portfólio</h3>
-      O scroll entra num túnel 3D com as telas dos projetos, e os cases saem da parede.<br>
-      <sub>Three.js · GSAP · Vite</sub><br><br>
+      <a href="https://paulomarcelli.github.io/Projetos/Projetos/Portfolio/"><img src="https://raw.githubusercontent.com/paulomarcelli/Projetos/main/docs/capas/portfolio.webp" alt="Portfólio de Paulo Marcelli com computador antigo e limões sobre fundo amarelo"></a>
+      <h3>🍋 Portfólio</h3>
+      Uma TV de tubo para explorar meus projetos, com seis canais, textura VHS e uma versão alternativa em 3D.<br>
+      <sub>JavaScript · Vite · Three.js · GSAP</sub><br><br>
       <a href="https://paulomarcelli.github.io/Projetos/Projetos/Portfolio/"><b>Abrir o portfólio ↗</b></a> · <a href="https://github.com/paulomarcelli/Projetos/tree/main/Projetos/Portfolio">Código</a>
     </td>
     <td width="50%" valign="top">
@@ -87,12 +87,19 @@
       <sub>PixiJS · JavaScript · arte gerada com IA</sub><br><br>
       <a href="https://paulomarcelli.github.io/Projetos/Projetos/Aurora/"><b>Jogar o protótipo ↗</b></a> · <a href="https://github.com/paulomarcelli/Projetos/tree/main/Projetos/Aurora-Jogo">Código</a>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/paulomarcelli/Projetos/tree/main/Projetos/Starlet"><img src="https://raw.githubusercontent.com/paulomarcelli/Projetos/main/docs/capas/starlet.webp" alt="Quatro modelos de retrospectiva musical do Starlet"></a>
+      <h3>🍋 Starlet</h3>
+      Retrospectivas musicais para os Stories. O ranking do Spotify vira um recibo, um ingresso ou uma fita VHS.<br>
+      <sub>JavaScript · Canvas · Java · Go</sub><br><br>
+      <a href="https://github.com/paulomarcelli/Projetos/tree/main/Projetos/Starlet"><b>Conhecer o app ↗</b></a>
+    </td>
   </tr>
 </table>
 
-<p align="center"><a href="https://github.com/paulomarcelli/Projetos"><b>Abrir o grimório inteiro →</b></a></p>
+<p align="center"><a href="https://github.com/paulomarcelli/Projetos"><b>Ver todos os projetos →</b></a></p>
 
-<img src="./assets/caos/escritos.svg" alt="Escritos no Substack" height="56" />
+<img src="./assets/limao/escritos.png" alt="Escritos no Substack" height="44" />
 
 <!-- SUBSTACK:START -->- [Uma voz e nenhum vídeo: os bastidores do fã-site da Sofia Carson](https://paulomarcelli.substack.com/p/uma-voz-e-nenhum-video-os-bastidores)
 - [Eu não baixei esse celular: desenhei um Galaxy S26 Ultra inteiro em código](https://paulomarcelli.substack.com/p/eu-nao-baixei-esse-celular-desenhei)
@@ -101,40 +108,40 @@
 
 <sub>A lista se atualiza sozinha todo dia, a partir do feed do Substack.</sub>
 
-<img src="./assets/caos/arsenal.svg" alt="Arsenal" height="56" />
+<img src="./assets/limao/arsenal.png" alt="Tecnologias" height="44" />
 
 **IA e dados**<br>
-![Python](https://img.shields.io/badge/Python-1a0508?style=flat-square&logo=python&logoColor=ff1f3d&labelColor=0a0204)
-![FastAPI](https://img.shields.io/badge/FastAPI-1a0508?style=flat-square&logo=fastapi&logoColor=ff1f3d&labelColor=0a0204)
-![Neo4j](https://img.shields.io/badge/Neo4j-1a0508?style=flat-square&logo=neo4j&logoColor=ff1f3d&labelColor=0a0204)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-1a0508?style=flat-square&logo=scikitlearn&logoColor=ff1f3d&labelColor=0a0204)
-![n8n](https://img.shields.io/badge/n8n-1a0508?style=flat-square&logo=n8n&logoColor=ff1f3d&labelColor=0a0204)
-![OpenAI](https://img.shields.io/badge/OpenAI-1a0508?style=flat-square&logo=openai&logoColor=ff1f3d&labelColor=0a0204)
-![Gemini](https://img.shields.io/badge/Gemini-1a0508?style=flat-square&logo=googlegemini&logoColor=ff1f3d&labelColor=0a0204)
-![Claude](https://img.shields.io/badge/Claude-1a0508?style=flat-square&logo=anthropic&logoColor=ff1f3d&labelColor=0a0204)
+![Python](https://img.shields.io/badge/Python-a52b22?style=flat-square&logo=python&logoColor=ffea92&labelColor=85231e)
+![FastAPI](https://img.shields.io/badge/FastAPI-a52b22?style=flat-square&logo=fastapi&logoColor=ffea92&labelColor=85231e)
+![Neo4j](https://img.shields.io/badge/Neo4j-a52b22?style=flat-square&logo=neo4j&logoColor=ffea92&labelColor=85231e)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-a52b22?style=flat-square&logo=scikitlearn&logoColor=ffea92&labelColor=85231e)
+![n8n](https://img.shields.io/badge/n8n-a52b22?style=flat-square&logo=n8n&logoColor=ffea92&labelColor=85231e)
+![OpenAI](https://img.shields.io/badge/OpenAI-a52b22?style=flat-square&logo=openai&logoColor=ffea92&labelColor=85231e)
+![Gemini](https://img.shields.io/badge/Gemini-a52b22?style=flat-square&logo=googlegemini&logoColor=ffea92&labelColor=85231e)
+![Claude](https://img.shields.io/badge/Claude-a52b22?style=flat-square&logo=anthropic&logoColor=ffea92&labelColor=85231e)
 
 **Web e 3D**<br>
-![HTML5](https://img.shields.io/badge/HTML5-1a0508?style=flat-square&logo=html5&logoColor=ff1f3d&labelColor=0a0204)
-![CSS3](https://img.shields.io/badge/CSS3-1a0508?style=flat-square&logo=css3&logoColor=ff1f3d&labelColor=0a0204)
-![JavaScript](https://img.shields.io/badge/JavaScript-1a0508?style=flat-square&logo=javascript&logoColor=ff1f3d&labelColor=0a0204)
-![TypeScript](https://img.shields.io/badge/TypeScript-1a0508?style=flat-square&logo=typescript&logoColor=ff1f3d&labelColor=0a0204)
-![React](https://img.shields.io/badge/React-1a0508?style=flat-square&logo=react&logoColor=ff1f3d&labelColor=0a0204)
-![Vite](https://img.shields.io/badge/Vite-1a0508?style=flat-square&logo=vite&logoColor=ff1f3d&labelColor=0a0204)
-![Three.js](https://img.shields.io/badge/Three.js-1a0508?style=flat-square&logo=threedotjs&logoColor=ff1f3d&labelColor=0a0204)
-![GSAP](https://img.shields.io/badge/GSAP-1a0508?style=flat-square&logo=greensock&logoColor=ff1f3d&labelColor=0a0204)
+![HTML5](https://img.shields.io/badge/HTML5-a52b22?style=flat-square&logo=html5&logoColor=ffea92&labelColor=85231e)
+![CSS3](https://img.shields.io/badge/CSS3-a52b22?style=flat-square&logo=css3&logoColor=ffea92&labelColor=85231e)
+![JavaScript](https://img.shields.io/badge/JavaScript-a52b22?style=flat-square&logo=javascript&logoColor=ffea92&labelColor=85231e)
+![TypeScript](https://img.shields.io/badge/TypeScript-a52b22?style=flat-square&logo=typescript&logoColor=ffea92&labelColor=85231e)
+![React](https://img.shields.io/badge/React-a52b22?style=flat-square&logo=react&logoColor=ffea92&labelColor=85231e)
+![Vite](https://img.shields.io/badge/Vite-a52b22?style=flat-square&logo=vite&logoColor=ffea92&labelColor=85231e)
+![Three.js](https://img.shields.io/badge/Three.js-a52b22?style=flat-square&logo=threedotjs&logoColor=ffea92&labelColor=85231e)
+![GSAP](https://img.shields.io/badge/GSAP-a52b22?style=flat-square&logo=greensock&logoColor=ffea92&labelColor=85231e)
 
 **Jogos, banco de dados e ferramentas**<br>
-![PixiJS](https://img.shields.io/badge/PixiJS-1a0508?style=flat-square&labelColor=0a0204)
-![Phaser](https://img.shields.io/badge/Phaser-1a0508?style=flat-square&labelColor=0a0204)
-![Godot](https://img.shields.io/badge/Godot-1a0508?style=flat-square&logo=godotengine&logoColor=ff1f3d&labelColor=0a0204)
-![SQL (Oracle · MySQL)](https://img.shields.io/badge/SQL_%28Oracle_%C2%B7_MySQL%29-1a0508?style=flat-square&logo=oracle&logoColor=ff1f3d&labelColor=0a0204)
-![C#](https://img.shields.io/badge/C%23-1a0508?style=flat-square&logo=dotnet&logoColor=ff1f3d&labelColor=0a0204)
-![Git](https://img.shields.io/badge/Git-1a0508?style=flat-square&logo=git&logoColor=ff1f3d&labelColor=0a0204)
-![Figma](https://img.shields.io/badge/Figma-1a0508?style=flat-square&logo=figma&logoColor=ff1f3d&labelColor=0a0204)
-![Blender](https://img.shields.io/badge/Blender-1a0508?style=flat-square&logo=blender&logoColor=ff1f3d&labelColor=0a0204)
-![Notion](https://img.shields.io/badge/Notion-1a0508?style=flat-square&logo=notion&logoColor=ff1f3d&labelColor=0a0204)
+![PixiJS](https://img.shields.io/badge/PixiJS-a52b22?style=flat-square&labelColor=85231e)
+![Phaser](https://img.shields.io/badge/Phaser-a52b22?style=flat-square&labelColor=85231e)
+![Godot](https://img.shields.io/badge/Godot-a52b22?style=flat-square&logo=godotengine&logoColor=ffea92&labelColor=85231e)
+![SQL (Oracle · MySQL)](https://img.shields.io/badge/SQL_%28Oracle_%C2%B7_MySQL%29-a52b22?style=flat-square&logo=oracle&logoColor=ffea92&labelColor=85231e)
+![C#](https://img.shields.io/badge/C%23-a52b22?style=flat-square&logo=dotnet&logoColor=ffea92&labelColor=85231e)
+![Git](https://img.shields.io/badge/Git-a52b22?style=flat-square&logo=git&logoColor=ffea92&labelColor=85231e)
+![Figma](https://img.shields.io/badge/Figma-a52b22?style=flat-square&logo=figma&logoColor=ffea92&labelColor=85231e)
+![Blender](https://img.shields.io/badge/Blender-a52b22?style=flat-square&logo=blender&logoColor=ffea92&labelColor=85231e)
+![Notion](https://img.shields.io/badge/Notion-a52b22?style=flat-square&logo=notion&logoColor=ffea92&labelColor=85231e)
 
-<img src="./assets/caos/trajetoria.svg" alt="Trajetória" height="56" />
+<img src="./assets/limao/trajetoria.png" alt="Trajetória" height="44" />
 
 | | Onde | Quando |
 | --- | --- | --- |
@@ -150,7 +157,7 @@
 
 **Idiomas:** 🇧🇷 português (nativo) · 🇺🇸 inglês (fluente) · 🇪🇸 espanhol (fluente)
 
-<img src="./assets/caos/realidade.svg" alt="A realidade no GitHub" height="56" />
+<img src="./assets/limao/realidade.png" alt="Atividade no GitHub" height="44" />
 
 <p align="center">
   <picture>
@@ -162,13 +169,13 @@
 
 <div align="center">
   <a href="https://github.com/paulomarcelli">
-    <img height="170em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=paulomarcelli&show_icons=true&include_all_commits=true&count_private=true&locale=pt-br&bg_color=0a0204&title_color=ff1f3d&icon_color=ff4d6d&text_color=f6d6dc&border_color=7a0a1c" alt="Estatísticas do GitHub" />
-    <img height="170em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs?username=paulomarcelli&layout=compact&langs_count=8&locale=pt-br&bg_color=0a0204&title_color=ff1f3d&icon_color=ff4d6d&text_color=f6d6dc&border_color=7a0a1c" alt="Linguagens mais usadas" />
+    <img height="170em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=paulomarcelli&show_icons=true&include_all_commits=true&count_private=true&locale=pt-br&bg_color=85231e&title_color=ffea92&icon_color=ffe991&text_color=fff6d7&border_color=dc8c37" alt="Estatísticas do GitHub" />
+    <img height="170em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs?username=paulomarcelli&layout=compact&langs_count=8&locale=pt-br&bg_color=85231e&title_color=ffea92&icon_color=ffe991&text_color=fff6d7&border_color=dc8c37" alt="Linguagens mais usadas" />
   </a>
 </div>
 
 <div align="center">
-<img src="./assets/caos/divisor.svg" alt="" width="100%" />
+<img src="./assets/limao/divisor.svg" alt="" width="100%" />
 
 <sub>Obrigado pela visita! Se algum projeto te interessou, me chama no <a href="https://www.linkedin.com/in/paulo-marcelli-06a7bb304/">LinkedIn</a>.</sub>
 </div>
