@@ -20,5 +20,5 @@ jobs:
           feed_list: "https://paulomarcelli.substack.com/feed"
           comment_tag_name: "SUBSTACK"
           max_post_count: 3
-          template: "- [$title]($url)$newline"
+          template: "$newline- [$title]($url)"
           commit_message: "Atualiza os últimos posts do Substack"
